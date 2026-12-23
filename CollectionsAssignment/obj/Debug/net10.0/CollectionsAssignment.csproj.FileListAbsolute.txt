@@ -1,0 +1,14 @@
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/obj/Debug/net10.0/CollectionsAssignment.GeneratedMSBuildEditorConfig.editorconfig
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/obj/Debug/net10.0/CollectionsAssignment.AssemblyInfoInputs.cache
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/obj/Debug/net10.0/CollectionsAssignment.AssemblyInfo.cs
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/obj/Debug/net10.0/CollectionsAssignment.csproj.CoreCompileInputs.cache
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/bin/Debug/net10.0/CollectionsAssignment
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/bin/Debug/net10.0/CollectionsAssignment.deps.json
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/bin/Debug/net10.0/CollectionsAssignment.runtimeconfig.json
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/bin/Debug/net10.0/CollectionsAssignment.dll
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/bin/Debug/net10.0/CollectionsAssignment.pdb
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/obj/Debug/net10.0/CollectionsAssignment.dll
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/obj/Debug/net10.0/refint/CollectionsAssignment.dll
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/obj/Debug/net10.0/CollectionsAssignment.pdb
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/obj/Debug/net10.0/CollectionsAssignment.genruntimeconfig.cache
+/home/haidy/RiderProjects/CollectionsAssignment/CollectionsAssignment/obj/Debug/net10.0/ref/CollectionsAssignment.dll
